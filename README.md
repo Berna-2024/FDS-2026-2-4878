@@ -14,12 +14,7 @@ Pendiente de indicar el nombre, la fuente, el contenido y la licencia del datase
 
 ## Integrantes
 
-Pendiente de registrar los nombres de los integrantes del grupo 3.
-
-## Conclusiones
-
-Pendientes hasta completar el análisis.
-
-## Licencia de uso
-
-Pendiente de definir la licencia del trabajo y confirmar las condiciones de uso y redistribución del dataset.
+-
+- Condori Valeriano, Andy Cristian
+-
+-
