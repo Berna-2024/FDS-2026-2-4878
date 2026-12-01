@@ -16,5 +16,5 @@ Pendiente de indicar el nombre, la fuente, el contenido y la licencia del datase
 
 -
 - Condori Valeriano, Andy Cristian
--
+- Palacios Paulino, Matías Alessandro
 -
